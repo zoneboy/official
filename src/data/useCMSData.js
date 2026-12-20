@@ -9,6 +9,7 @@ const TAG_COLORS = {
   Workshop: { tagBg: COLORS.primary + "15", tagColor: COLORS.primary },
   Webinar: { tagBg: COLORS.tertiary + "15", tagColor: COLORS.tertiary },
   Meeting: { tagBg: COLORS.secondary + "15", tagColor: COLORS.secondary },
+  Exhibition: { tagBg: COLORS.primary + "20", tagColor: COLORS.primary },
   Insights: { tagBg: COLORS.secondaryContainer + "20", tagColor: COLORS.secondary },
   National: { tagBg: COLORS.primary + "15", tagColor: COLORS.primary },
   "State News": { tagBg: COLORS.tertiary + "15", tagColor: COLORS.tertiary },
